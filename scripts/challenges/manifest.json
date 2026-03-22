@@ -1,0 +1,35 @@
+[
+  {
+    "slug": "paris-eiffel-2024-01-01",
+    "title": "A tower by the Seine",
+    "image_url": "https://en.wikipedia.org/wiki/Eiffel_Tower#/media/File:Les_fondations_de_la_Tour_Eiffel,_ma%C3%A7onneries.jpg",
+    "release_date": "2025-01-01",
+    "status": "active",
+    "difficulty": "easy",
+    "hint": "City of Lights",
+    "target_lat": 48.8584,
+    "target_lng": 2.2945
+  },
+  {
+    "slug": "tokyo-shibuya-2024-01-02",
+    "title": "The busiest crossing on Earth",
+    "image_url": "https://en.wikipedia.org/wiki/Shibuya#/media/File:Shibuya_scramble_square_sky_view_of_crossing_(48995414042).jpg",
+    "release_date": "2025-01-02",
+    "status": "scheduled",
+    "difficulty": "medium",
+    "hint": null,
+    "target_lat": 35.6595,
+    "target_lng": 139.7004
+  },
+  {
+    "slug": "sydney-opera-2024-01-03",
+    "title": "Sails on the harbour",
+    "image_url": "https://en.wikipedia.org/wiki/Sydney_Opera_House#/media/File:Sydney_Opera_House_restaurant_April_2019.jpg",
+    "release_date": "2025-01-03",
+    "status": "scheduled",
+    "difficulty": "easy",
+    "hint": "Southern hemisphere",
+    "target_lat": -33.8568,
+    "target_lng": 151.2153
+  }
+]

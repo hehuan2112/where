@@ -1,0 +1,12 @@
+{
+  "name": "where-scripts",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "ingest": "bun run ingest-challenges.ts",
+    "ingest:dry": "bun run ingest-challenges.ts --dry-run"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0"
+  }
+}
